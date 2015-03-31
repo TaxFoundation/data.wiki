@@ -50,3 +50,26 @@ Good:
 Bad:
 * `$10,267.91`
 * `39.5%`
+
+## Example of a Correctly Formatted Data Set
+
+File name: `iowa-property-tax-rates-2014.csv`
+
+| `countyId` | `county` | `propertyTaxRate` |
+| ---: | :--- | ---: |
+| 19001 | Adair | 0.0307 |
+| 19003 | Adams | 0.0276 |
+| 19005 | Allamakee | 0.0268 |
+| 19007 | Appanoose | 0.0368 |
+| 19009 | Audubon | 0.0306 |
+| 19011 | Benton | 0.028 |
+| 19013 | Black Hawk | 0.0351 |
+| 19015 | Boone | 0.0309 |
+| 19017 | Bremer | 0.0301 |
+| 19019 | Buchanan | 0.0309 |
+| 19021 | Buena Vista | 0.0304 |
+| 19023 | Butler | 0.0293 |
+| 19025 | Calhoun | 0.0282 |
+| 19027 | Carroll | 0.0236 |
+| 19029 | Cass | 0.0317 |
+| 19031 | Cedar | 0.0277 |
